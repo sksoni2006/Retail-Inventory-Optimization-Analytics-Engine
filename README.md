@@ -8,7 +8,8 @@ An advanced, end-to-end SQL data pipeline and analytics engine designed to optim
 
 The project features a fully interactive web application built with **Streamlit** and **Matplotlib** to visualize the final outputs of the SQL pipeline.
 
-![Dashboard Preview](./Graph.png)
+![Dashboard Preview]<img width="1456" height="620" alt="Graph" src="https://github.com/user-attachments/assets/145ce8cf-1b1f-4713-b175-b48629637221" />
+
 
 * **Stockout Risk vs. Inventory Age:** A scatter plot identifying items that are stocking out too often or sitting on shelves too long (High Days Sales of Inventory).
 * **Supplier Performance:** A grouped bar chart comparing actual delivery lags against expected lead times to track vendor reliability by category.
@@ -19,7 +20,8 @@ The project features a fully interactive web application built with **Streamlit*
 
 The database follows a highly optimized relational structure to handle time-series retail data efficiently.
 
-![ER Diagram](./ERD_Diagram.png)
+![ER Diagram]<img width="713" height="672" alt="ERD Diagram" src="https://github.com/user-attachments/assets/fa14483d-e08c-4464-852c-50215b3fcf17" />
+
 
 ### Schema Overview
 * **`Product`**: Master table storing `ProductID`, `Category`, and dynamically assigned `LeadTimeDays`.
